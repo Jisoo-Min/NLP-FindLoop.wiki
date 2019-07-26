@@ -1,10 +1,10 @@
 ## In train-set (4978 data)
 
 1. Query
-<img src="https://github.com/jiisoo/NLP-FindLoop/blob/wiki/wiki/picture/train_query.png" width="55%">
+<img src="https://github.com/jiisoo/NLP-FindLoop/blob/wiki/wiki/picture/train_query.png" width="65%">
 
 2. Slots
-<img src="https://github.com/jiisoo/NLP-FindLoop/blob/wiki/wiki/picture/train_slots.png" width="50%">
+<img src="https://github.com/jiisoo/NLP-FindLoop/blob/wiki/wiki/picture/train_slots.png" width="60%">
  
 
 3. Intent
