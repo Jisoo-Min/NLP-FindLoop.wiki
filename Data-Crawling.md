@@ -15,6 +15,6 @@ nodejs ./crawling_codingbat.js
 
 ## Code structure
 crawl_chapter() is crawling problem list from codingbat chapter page.  
-like [here](https://codingbat.com/java/Warmup-1)  
+chapter page example is [here](https://codingbat.com/java/Warmup-1)  
 crawl_prob() is crawling problem description from codingbat problem page.  
-like [here](https://codingbat.com/prob/p187868)  
+problem page example is [here](https://codingbat.com/prob/p187868)  
