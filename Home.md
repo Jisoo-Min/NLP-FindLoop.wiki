@@ -6,3 +6,16 @@ Welcome to the NLP-FindLoop wiki!
 This data is used in the paper we referred
 
 3. [Description of Codingbat Dataset](https://github.com/jiisoo/NLP-FindLoop/wiki/CodingBat-Dataset-Description)
+
+4. [Tool for labeling data]()<br/>
+Assigned to Yeonji
+
+5. [Determine Loops](https://github.com/jiisoo/NLP-FindLoop/wiki/Determine-loop-statements)<br/>
+Assigned to Jinwook
+
+6. [RNN]() <br/>
+Assigned to Jisoo
+
+7. [CRF]() <br/>
+Assigned to Dohyun
+
