@@ -18,3 +18,7 @@ crawl_chapter() is crawling problem list from codingbat chapter page.
 chapter page example is [here](https://codingbat.com/java/Warmup-1)  
 crawl_prob() is crawling problem description from codingbat problem page.  
 problem page example is [here](https://codingbat.com/prob/p187868)  
+
+## Crawled dataset
+Dataset we crawled is saved as .csv file, and we uploaded [here](https://github.com/jiisoo/NLP-FindLoop/tree/master/Crawling)  
+
