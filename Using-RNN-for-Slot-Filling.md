@@ -9,6 +9,6 @@ is13 <br/>
 ### How to run the Code
 
 In parent folder of root directory <br/>
-`python3 is13/examples/elman-forward.py` <br/>
-`python3 is13/examples/jordan-forward.py`
+`python3 is13/examples/elman-forward.py` to run Elman RNN<br/>
+`python3 is13/examples/jordan-forward.py` to run Jordan RNN
 
