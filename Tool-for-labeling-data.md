@@ -1,6 +1,6 @@
 ## 
 
-We developed this tool for __sequence labeling__ using __PyQt5__
+We developed this tool to label per each word in sentence using __PyQt5__
 
 code is [here](https://github.com/jiisoo/NLP-FindLoop/blob/master/parameter-identification/Labeling_Tool.py)
 
