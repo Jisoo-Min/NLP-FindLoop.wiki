@@ -13,7 +13,7 @@ Assigned to Yeonji
 5. [Determine Loops](https://github.com/jiisoo/NLP-FindLoop/wiki/Determine-loop-statements)<br/>
 Assigned to Dohyun
 
-6. [RNN]() <br/>
+6. [RNN](https://github.com/jiisoo/NLP-FindLoop/wiki/Using-RNN-for-Slot-Filling) <br/>
 Assigned to Jisoo
 
 7. [CRF]() <br/>
