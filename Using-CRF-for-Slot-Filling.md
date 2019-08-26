@@ -1,3 +1,5 @@
+https://github.com/albertauyeung/python-crf-named-entity-recognition
+
 # Conditional Random Field (CRF) 
 
 * First Proposal
@@ -16,4 +18,3 @@
  ('return', 'X'),('true', 'X'),('if', 'X'),('each', 'X'),('score', 'X'),
 ('is', 'X'),('equal', 'X'),('or', 'X'),('greater', 'X'),('than', 'X'),
  ('the', 'X'),('one', 'X'),('before.', 'X')`
-
