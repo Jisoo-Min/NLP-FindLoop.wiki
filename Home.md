@@ -11,11 +11,11 @@ This data is used in the paper we referred
 Assigned to Yeonji
 
 5. [Determine Loops](https://github.com/jiisoo/NLP-FindLoop/wiki/Determine-loop-statements)<br/>
-Assigned to Jinwook
+Assigned to Dohyun
 
 6. [RNN]() <br/>
 Assigned to Jisoo
 
 7. [CRF]() <br/>
-Assigned to Dohyun
+Assigned to Yeonji
 
