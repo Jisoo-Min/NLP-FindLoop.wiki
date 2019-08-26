@@ -7,10 +7,10 @@ is13 <br/>
 
 ### Folder description
 1. data : load data
-2. examples : running code for elman-RNN and jordan-RNN
+2. examples : run code for elman-RNN and jordan-RNN
 3. metrics : compute accuracy
 4. rnn : set model for elman-RNN and jordan-RNN
-5. utils : suffle list, get window-size words
+5. utils : suffle list, do minibatch, and get window-size words
 ### How to run the Code
 (This code is written, based on [is13](https://github.com/mesnilgr/is13))
 
