@@ -14,8 +14,6 @@ Assigned to Yeonji
 Assigned to Dohyun
 
 6. [RNN](https://github.com/jiisoo/NLP-FindLoop/wiki/Using-RNN-for-Slot-Filling) <br/>
-Assigned to Jisoo
 
-7. [CRF]() <br/>
-Assigned to Yeonji
+7. [CRF](https://github.com/jiisoo/NLP-FindLoop/wiki/Using-CRF-for-Slot-Filling) <br/>
 
