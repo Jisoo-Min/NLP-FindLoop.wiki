@@ -3,7 +3,7 @@ code : [CRF.ipynb](https://github.com/jiisoo/NLP-FindLoop/blob/master/parameter-
 # Conditional Random Field (CRF) 
 
 * First Proposal : [Lafferty et al.](http://repository.upenn.edu/cgi/viewcontent.cgi?article=1162&context=cis_papers)
-* Type of __probabilistic graphical model__ that can be used for __sequential labeling__
+* Type of __probabilistic graphical model__ that can be used for __sequential labeling__, which is needed for Slot Filling
 
 # Dataset
 
